@@ -1,0 +1,7 @@
+[user]
+	name = Lucas Abura
+	email = aburalucas10@gmail.com
+[init]
+	defaultBranch = main
+[core]
+	editor = code --wait

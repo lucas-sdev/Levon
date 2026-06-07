@@ -1,0 +1,17 @@
+#cloud-config
+users:
+  - name: ubuntu
+    gecos: Ubuntu
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    groups: users, admin
+    lock_passwd: false
+    passwd: '$6$JW9PaCkY$YNoX1x3Q9rNrIqJnrpYnxCfv5Q5Ml0WbJIgeyBqwrEoI6ZcuYKXngKboU8T1zLb0T2ql/Xc9x5qMGpohvVzbX0'
+ssh_pwauth: true
+chpasswd:
+  list: |
+    ubuntu:ubuntu
+  expire: false
+ssh_authorized_keys: []
+package_update: true
+packages:
+  - qemu-guest-agent

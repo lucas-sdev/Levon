@@ -1,0 +1,15 @@
+# Ignore common home directory config and cache files
+.bash_history
+.bash_logout
+.bashrc
+.lesshst
+.motd_shown
+.profile
+.wget-hsts
+.cache/
+.config/
+.copilot/
+.dotnet/
+.local/
+.npm/
+.vscode-server/

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LUCAS ABURA — Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">LUCAS ABURA</a>
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+        <nav id="site-nav" class="site-nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1>Hi, I'm Lucas Abura</h1>
+            <p>Frontend developer building accessible, performant web apps.</p>
+            <p><a class="cta" href="#projects">See my work</a></p>
+          </div>
+          <div class="hero-avatar" aria-hidden="true">
+            <!-- Simple SVG avatar -->
+            <svg
+              width="120"
+              height="120"
+              viewBox="0 0 120 120"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <linearGradient id="g" x1="0" x2="1">
+                  <stop offset="0" stop-color="#6C63FF" />
+                  <stop offset="1" stop-color="#00C2FF" />
+                </linearGradient>
+              </defs>
+              <circle cx="60" cy="60" r="58" fill="url(#g)" />
+              <circle cx="60" cy="50" r="22" fill="#fff" />
+              <path d="M30 95c8-18 36-18 60 0" fill="#fff" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h2>About</h2>
+        <p>
+          I design and build web experiences. I focus on clean interfaces,
+          performant code, and delightful interactions.
+        </p>
+      </section>
+
+      <section id="projects" class="container projects">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Project One</h3>
+            <p>Short description of the project. Tools: HTML, CSS, JS.</p>
+            <p><a href="#">View</a></p>
+          </article>
+
+          <article class="card">
+            <h3>Project Two</h3>
+            <p>Short description of the project. Tools: React, Node.</p>
+            <p><a href="#">View</a></p>
+          </article>
+
+          <article class="card">
+            <h3>Project Three</h3>
+            <p>Short description of the project. Tools: Python, Flask.</p>
+            <p><a href="#">View</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h2>Contact</h2>
+        <p>Want to work together? Send a message.</p>
+        <form id="contact-form">
+          <label>
+            Your email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Your Name — Built with care.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
