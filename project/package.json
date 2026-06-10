@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-image-optimizer",
+  "version": "1.0.0",
+  "description": "Generate responsive profile image sizes for the portfolio.",
+  "scripts": {
+    "generate-profile-images": "node generate-profile-images.js"
+  },
+  "dependencies": {
+    "sharp": "^0.32.0"
+  }
+}

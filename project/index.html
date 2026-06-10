@@ -3,21 +3,23 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>LUCAS ABURA — Portfolio</title>
+    <title>LUCAS AGAYA — Portfolio</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#">LUCAS ABURA</a>
+        <a class="brand" href="#">LUCAS AGAYA</a>
         <button
           id="nav-toggle"
           class="nav-toggle"
           aria-label="Toggle navigation"
+          aria-controls="site-nav"
+          aria-expanded="false"
         >
           ☰
         </button>
-        <nav id="site-nav" class="site-nav">
+        <nav id="site-nav" class="site-nav" role="navigation">
           <a href="#about">About</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
@@ -29,29 +31,35 @@
       <section class="hero">
         <div class="container hero-inner">
           <div class="hero-text">
-            <h1>Hi, I'm Lucas Abura</h1>
+            <h1>Hi, I'm Lucas Agaya</h1>
             <p>Frontend developer building accessible, performant web apps.</p>
             <p><a class="cta" href="#projects">See my work</a></p>
           </div>
-          <div class="hero-avatar" aria-hidden="true">
-            <!-- Simple SVG avatar -->
-            <svg
-              width="120"
-              height="120"
-              viewBox="0 0 120 120"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <defs>
-                <linearGradient id="g" x1="0" x2="1">
-                  <stop offset="0" stop-color="#6C63FF" />
-                  <stop offset="1" stop-color="#00C2FF" />
-                </linearGradient>
-              </defs>
-              <circle cx="60" cy="60" r="58" fill="url(#g)" />
-              <circle cx="60" cy="50" r="22" fill="#fff" />
-              <path d="M30 95c8-18 36-18 60 0" fill="#fff" />
-            </svg>
-          </div>
+          <picture class="hero-avatar">
+            <source
+              type="image/webp"
+              srcset="
+                images/profile-320.webp   320w,
+                images/profile-640.webp   640w,
+                images/profile-1024.webp 1024w
+              "
+              sizes="(max-width: 768px) 150px, 200px"
+            />
+            <source
+              type="image/jpeg"
+              srcset="
+                images/profile-320.jpg   320w,
+                images/profile-640.jpg   640w,
+                images/profile-1024.jpg 1024w
+              "
+              sizes="(max-width: 768px) 150px, 200px"
+            />
+            <img
+              src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIwIiB4Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNmM2M2ZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBjMmZmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTQiIGZpbGw9InVybCgjYSkiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjUyIiByPSIyMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0zMCA5MGM4LTE4IDM2LTE4IDYwIDAiIGZpbGw9IiNmZmYiLz48L3N2Zz4="
+              alt="Profile photo"
+              class="avatar"
+            />
+          </picture>
         </div>
       </section>
 
@@ -67,6 +75,11 @@
         <h2>Projects</h2>
         <div class="grid">
           <article class="card">
+            <img
+              src="images/project1.svg"
+              alt="Project One screenshot"
+              class="project-img"
+            />
             <h3>Project One</h3>
             <p>Short description of the project. Tools: HTML, CSS, JS.</p>
             <p><a href="#">View</a></p>
@@ -105,10 +118,10 @@
 
     <footer class="site-footer">
       <div class="container">
-        <p>© <span id="year"></span> Your Name — Built with care.</p>
+        <p>© <span id="year"></span> Lucas Abura — Built with care.</p>
       </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
   </body>
 </html>

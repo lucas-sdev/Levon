@@ -194,6 +194,16 @@ button {
   filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
 }
 
+.hero-avatar .avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+  border: 4px solid rgba(255, 255, 255, 0.12);
+}
+
 /* ============================================
    ABOUT SECTION
    ============================================ */
@@ -272,6 +282,14 @@ button {
 
 .card a:hover {
   color: #00c2ff;
+}
+
+.project-img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  display: block;
 }
 
 /* ============================================
