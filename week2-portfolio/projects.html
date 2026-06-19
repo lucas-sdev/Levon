@@ -1,106 +1,72 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio | Projects</title>
-    <link rel="stylesheet" href="styles.css" />
+    <title>Luke-sdev Portfolio | Projects</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header class="site-header">
-      <div class="shell nav-shell">
-        <a class="brand" href="index.html">Lucas Abura</a>
-        <nav aria-label="Primary" class="site-nav">
+      <div class="container header-inner">
+        <a href="index.html" class="brand">Luke-sdev</a>
+        <nav class="site-nav" aria-label="Primary navigation">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
-          <a href="projects.html" aria-current="page">Projects</a>
+          <a href="projects.html">Projects</a>
           <a href="contact.html">Contact</a>
         </nav>
       </div>
     </header>
-    <main class="shell">
-      <section class="card">
+
+    <main class="container main-content">
+      <section class="page-intro">
         <p class="eyebrow">Projects</p>
-        <h1>Three project ideas I can build next.</h1>
-        <p>
-          These are planned projects for now, but each one has a clear purpose,
-          a visual, and a summary of what it will cover.
+        <h1>Recent work that balances structure, brand, and usability.</h1>
+        <p class="intro-copy">
+          Each project is designed with a strong layout system, intentional
+          color accents, and responsive components that adapt smoothly to all
+          screen sizes.
         </p>
       </section>
 
-      <section class="project-grid">
-        <article class="card project-card">
-          <img
-            src="images/project-1.svg"
-            alt="Project one preview illustration"
-          />
-          <h2>Study Planner</h2>
+      <section class="projects-grid">
+        <article class="project-card">
+          <span class="project-tag">Brand Refresh</span>
+          <h2>Studio Landing Page</h2>
           <p>
-            A simple tool for tracking homework, deadlines, and revision
-            sessions in one place.
+            A visually calm portfolio landing page built with accessible
+            sections, contemporary spacing, and hover-friendly navigation.
           </p>
+          <a href="#" class="project-link">View case study</a>
         </article>
-        <article class="card project-card">
-          <img
-            src="images/project-2.svg"
-            alt="Project two preview illustration"
-          />
-          <h2>Portfolio Refresh</h2>
+        <article class="project-card">
+          <span class="project-tag">Interactive</span>
+          <h2>Service Selector</h2>
           <p>
-            A cleaner personal site with stronger layout, better spacing, and
-            improved navigation.
+            A multi-step service guide using clear cards, consistent spacing,
+            and button states that invite exploration.
           </p>
+          <a href="#" class="project-link">View case study</a>
         </article>
-        <article class="card project-card">
-          <img
-            src="images/project-3.svg"
-            alt="Project three preview illustration"
-          />
-          <h2>Local Business Landing Page</h2>
+        <article class="project-card">
+          <span class="project-tag">Structure</span>
+          <h2>Workflow Overview</h2>
           <p>
-            A one-page promotional site for a small business with services,
-            testimonials, and contact details.
+            A clean process page with centered containers, supportive visuals,
+            and a polished grid layout.
           </p>
+          <a href="#" class="project-link">View case study</a>
         </article>
-      </section>
-
-      <section class="card table-card">
-        <h2>Project summary</h2>
-        <table>
-          <thead>
-            <tr>
-              <th>Project</th>
-              <th>Status</th>
-              <th>Focus</th>
-              <th>Outcome</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Study Planner</td>
-              <td>Planned</td>
-              <td>Organization</td>
-              <td>Track daily tasks and deadlines</td>
-            </tr>
-            <tr>
-              <td>Portfolio Refresh</td>
-              <td>In progress</td>
-              <td>Layout</td>
-              <td>Improve structure and presentation</td>
-            </tr>
-            <tr>
-              <td>Local Business Landing Page</td>
-              <td>Planned</td>
-              <td>Content and calls to action</td>
-              <td>Generate inquiries from visitors</td>
-            </tr>
-          </tbody>
-        </table>
       </section>
     </main>
+
     <footer class="site-footer">
-      <div class="shell">
-        <p>&copy; 2026 Lucas Abura</p>
+      <div class="container footer-inner">
+        <p>
+          © 2026 Luke-sdev. Interested in collaborating?
+          <a href="contact.html">Say hello</a>.
+        </p>
       </div>
     </footer>
   </body>

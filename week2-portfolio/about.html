@@ -1,77 +1,102 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio | About</title>
-    <link rel="stylesheet" href="styles.css" />
+    <title>Luke-sdev Portfolio | About</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header class="site-header">
-      <div class="shell nav-shell">
-        <a class="brand" href="index.html">Lucas Abura</a>
-        <nav aria-label="Primary" class="site-nav">
+      <div class="container header-inner">
+        <a href="index.html" class="brand">Luke-sdev</a>
+        <nav class="site-nav" aria-label="Primary navigation">
           <a href="index.html">Home</a>
-          <a href="about.html" aria-current="page">About</a>
+          <a href="about.html">About</a>
           <a href="projects.html">Projects</a>
           <a href="contact.html">Contact</a>
         </nav>
       </div>
     </header>
-    <main class="shell">
-      <section class="card">
+
+    <main class="container main-content">
+      <section class="page-intro">
         <p class="eyebrow">About me</p>
-        <h1>Background, learning, and goals.</h1>
-        <p>
-          I’m developing my web skills by building real pages with clean
-          structure, consistent navigation, and simple content that communicates
-          clearly.
+        <h1>
+          Passionate about clean code, calm interfaces, and user-first design.
+        </h1>
+        <p class="intro-copy">
+          I combine technical precision with thoughtful styling to build
+          websites that feel reliable, simple, and polished. My focus is on
+          crafting layouts that are easy to navigate, accessible, and visually
+          consistent.
         </p>
       </section>
 
-      <section class="grid-2">
-        <article class="card">
-          <h2>Why I’m learning development</h2>
+      <section class="split-grid">
+        <article class="about-panel">
+          <h2>My approach</h2>
           <p>
-            I want to understand how websites are made from the ground up so I
-            can create useful, professional pages for school, personal projects,
-            and future clients.
+            I start with a strong structure: meaningful HTML, reusable
+            components, and responsive containers. Every page is designed with
+            consistent typography, balanced spacing, and interactive feedback.
           </p>
-        </article>
-        <figure class="card figure-card">
-          <img
-            src="images/bedroom-scene.svg"
-            alt="A modern bedroom with a glass divider, sofa, and lamp"
-          />
-          <figcaption>
-            A visual scene inspired by calm, modern interior design.
-          </figcaption>
-        </figure>
-      </section>
-
-      <section class="grid-2">
-        <article class="card">
-          <h2>Skills I’m building</h2>
-          <ul class="clean-list">
-            <li>Semantic HTML structure</li>
-            <li>Multi-page navigation</li>
-            <li>Tables, lists, and figures</li>
-            <li>Basic page organization and content hierarchy</li>
+          <ul>
+            <li>Mobile-first design for every screen size</li>
+            <li>Intentional spacing with custom CSS properties</li>
+            <li>Accessible color contrast and readable text</li>
           </ul>
         </article>
-        <article class="card">
-          <h2>My goals</h2>
-          <ol class="clean-list ordered-list">
-            <li>Build pages that are clear on desktop and mobile.</li>
-            <li>Practice better layout and presentation with every project.</li>
-            <li>Finish this portfolio and keep improving it over time.</li>
-          </ol>
-        </article>
+        <aside class="about-stats">
+          <div class="stat-card">
+            <span>3</span>
+            <p>core pages styled professionally</p>
+          </div>
+          <div class="stat-card">
+            <span>100%</span>
+            <p>responsive layout coverage</p>
+          </div>
+          <div class="stat-card">
+            <span>60+</span>
+            <p>hours refining spacing and interactions</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="skill-list">
+        <h2>Technical highlights</h2>
+        <div class="skills-grid">
+          <article>
+            <h3>Typography</h3>
+            <p>
+              Made for readability with line-height, letter-spacing, and modular
+              scale.
+            </p>
+          </article>
+          <article>
+            <h3>Layout</h3>
+            <p>
+              Flexible containers with max-width centering and modern display
+              utilities.
+            </p>
+          </article>
+          <article>
+            <h3>Interaction</h3>
+            <p>
+              Hover states on links and buttons reinforce a professional user
+              experience.
+            </p>
+          </article>
+        </div>
       </section>
     </main>
+
     <footer class="site-footer">
-      <div class="shell">
-        <p>&copy; 2026 Lucas Abura</p>
+      <div class="container footer-inner">
+        <p>
+          © 2026 Luke-sdev. View <a href="projects.html">projects</a> or
+          <a href="contact.html">connect</a>.
+        </p>
       </div>
     </footer>
   </body>

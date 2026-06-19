@@ -1,95 +1,82 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio | Home</title>
-    <link rel="stylesheet" href="styles.css" />
+    <title>Luke-sdev Portfolio | Home</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header class="site-header">
-      <div class="shell nav-shell">
-        <a class="brand" href="index.html">Lucas Abura</a>
-        <nav aria-label="Primary" class="site-nav">
-          <a href="index.html" aria-current="page">Home</a>
+      <div class="container header-inner">
+        <a href="index.html" class="brand">Luke-sdev</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="projects.html">Projects</a>
           <a href="contact.html">Contact</a>
         </nav>
       </div>
     </header>
-    <main class="shell">
-      <section class="hero card">
-        <p class="eyebrow">HTML Portfolio</p>
-        <h1>Welcome, I’m Lucas Abura.</h1>
-        <p class="lead">
-          I’m learning web development so I can design simple, useful websites
-          that feel clear, modern, and easy to use.
-        </p>
-        <p>
-          I’m building this portfolio as I practice HTML structure, page
-          organization, and content presentation across multiple pages.
-        </p>
-        <div class="actions">
-          <a class="button" href="about.html">Learn about me</a>
-          <a class="button button-secondary" href="projects.html"
-            >See projects</a
-          >
+
+    <main class="container main-content">
+      <section class="hero-card">
+        <div>
+          <p class="eyebrow">Web Portfolio</p>
+          <h1>
+            Designing polished digital experiences with clarity and confidence.
+          </h1>
+          <p class="intro-copy">
+            I’m a front-end developer focused on clean layouts, accessible
+            interfaces, and meaningful visuals. Explore my work, learn about my
+            process, and let’s build something elegant together.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="projects.html">View Projects</a>
+            <a class="btn btn-secondary" href="contact.html">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-copy">
+            <h2>Core Strengths</h2>
+            <ul>
+              <li>Responsive layout systems</li>
+              <li>Consistent typography and spacing</li>
+              <li>Modern CSS with custom properties</li>
+            </ul>
+          </div>
         </div>
       </section>
 
-      <section class="card figure-card feature-art">
-        <img
-          src="images/abstract-ribbons.svg"
-          alt="A warm abstract illustration with flowing translucent ribbons"
-        />
-        <figcaption>
-          A featured abstract piece inspired by the artwork you shared.
-        </figcaption>
-      </section>
-
-      <section class="grid-2">
-        <article class="card">
-          <h2>What you’ll find here</h2>
-          <ul class="clean-list">
-            <li>A short background and my learning goals.</li>
-            <li>Three project ideas with images and summaries.</li>
-            <li>Ways to contact me and expected response times.</li>
-          </ul>
-        </article>
-        <article class="card accent-card">
-          <h2>Current focus</h2>
+      <section class="feature-grid">
+        <article class="feature-card">
+          <h3>Clean structure</h3>
           <p>
-            Right now I’m practicing semantic HTML, linking pages together, and
-            organizing content into sections that are easy to scan.
+            Semantic HTML and a layout system built around centered containers,
+            max-width constraints, and generous spacing.
+          </p>
+        </article>
+        <article class="feature-card">
+          <h3>Visually calm palette</h3>
+          <p>
+            Soft backgrounds, rich accents, and subtle shadows create a
+            professional impression with depth.
+          </p>
+        </article>
+        <article class="feature-card">
+          <h3>Interaction polish</h3>
+          <p>
+            Hover states, accessible buttons, and consistent focus styles keep
+            the portfolio interactive and welcoming.
           </p>
         </article>
       </section>
-
-      <section class="grid-2">
-        <figure class="card figure-card">
-          <img
-            src="images/workspace-desk.svg"
-            alt="A desk setup with a laptop, notebook, coffee, and plant"
-          />
-          <figcaption>
-            A workspace illustration for the kind of projects I’m building.
-          </figcaption>
-        </figure>
-        <figure class="card figure-card">
-          <img
-            src="images/creative-notes.svg"
-            alt="A notebook and checklist with simple design shapes"
-          />
-          <figcaption>
-            A planning scene that matches the portfolio’s clean visual style.
-          </figcaption>
-        </figure>
-      </section>
     </main>
+
     <footer class="site-footer">
-      <div class="shell">
-        <p>&copy; 2026 Lucas Abura</p>
+      <div class="container footer-inner">
+        <p>© 2026 Luke-sdev. Crafted with HTML and CSS.</p>
+        <p><a href="contact.html">Reach out</a> for new opportunities.</p>
       </div>
     </footer>
   </body>
