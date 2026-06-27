@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">PD</span>
+          <div>
+            <p class="brand-label">Personal Dashboard</p>
+            <p class="brand-subtitle">A calm workspace for your day</p>
+          </div>
+        </div>
+        <div class="top-actions">
+          <div class="status-pill">Ready for the day</div>
+          <div class="date" id="current-date"></div>
+        </div>
+      </header>
+
+      <aside class="sidebar">
+        <div class="profile-card">
+          <div class="avatar">L</div>
+          <div>
+            <p class="profile-name">Hello, Lucas</p>
+            <p class="profile-role">Developer & planner</p>
+          </div>
+        </div>
+        <nav class="menu">
+          <a class="menu-link active" href="#">Overview</a>
+          <a class="menu-link" href="#">Tasks</a>
+          <a class="menu-link" href="#">Calendar</a>
+          <a class="menu-link" href="#">Notes</a>
+          <a class="menu-link" href="#">Analytics</a>
+        </nav>
+        <div class="quick-info">
+          <p>Focus timer</p>
+          <div class="focus-meter">
+            <span>25 min</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="content">
+        <section class="stats-grid">
+          <article class="card stat-card accent-1">
+            <p class="stat-label">Today</p>
+            <h2>Design review</h2>
+            <p class="stat-value">3 tasks due</p>
+          </article>
+          <article class="card stat-card accent-2">
+            <p class="stat-label">Weather</p>
+            <h2>72°F</h2>
+            <p class="stat-value">Sunny & clear</p>
+          </article>
+          <article class="card stat-card accent-3">
+            <p class="stat-label">Productivity</p>
+            <h2>84%</h2>
+            <p class="stat-value">On track</p>
+          </article>
+          <article class="card stat-card accent-4">
+            <p class="stat-label">Health</p>
+            <h2>7,100</h2>
+            <p class="stat-value">Steps today</p>
+          </article>
+        </section>
+
+        <section class="widgets">
+          <div class="widget card">
+            <div class="widget-header">
+              <h2>Next appointments</h2>
+              <button>View all</button>
+            </div>
+            <ul class="event-list">
+              <li>
+                <strong>10:00 AM</strong>
+                <span>Product sync</span>
+              </li>
+              <li>
+                <strong>1:30 PM</strong>
+                <span>Client check-in</span>
+              </li>
+              <li>
+                <strong>4:00 PM</strong>
+                <span>Creative planning</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="widget card">
+            <div class="widget-header">
+              <h2>Daily notes</h2>
+              <button>New note</button>
+            </div>
+            <p class="note-text">
+              Capture your ideas, reminders, or a quick plan for the afternoon.
+            </p>
+          </div>
+
+          <div class="widget card analytics-card">
+            <div class="widget-header">
+              <h2>Progress</h2>
+              <span class="badge">Updated</span>
+            </div>
+            <div class="progress-row">
+              <div>
+                <p>Tasks completed</p>
+                <strong>18 / 24</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 75%"></span></div>
+            </div>
+            <div class="progress-row">
+              <div>
+                <p>Weekly goals</p>
+                <strong>5 / 7</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 72%"></span></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      const dateEl = document.getElementById("current-date");
+      const now = new Date();
+      dateEl.textContent = now.toLocaleDateString(undefined, {
+        weekday: "long",
+        month: "long",
+        day: "numeric",
+      });
+    </script>
+  </body>
+</html>
